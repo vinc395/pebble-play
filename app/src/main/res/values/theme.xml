@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Pebble Play</string>
+    <string name="sound_toggle">Sounds and words</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF9EE</item>
+        <item name="android:colorAccent">#216F7E</item>
+        <item name="android:statusBarColor">#243653</item>
+        <item name="android:navigationBarColor">#243653</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
